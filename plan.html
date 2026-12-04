@@ -1,0 +1,370 @@
+<!DOCTYPE html>
+<html lang="zh-Hant">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>Kurt's World Tour · 2026–27 行程總規劃</title>
+<link rel="preconnect" href="https://fonts.googleapis.com"><link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Newsreader:ital,opsz,wght@0,6..72,400;0,6..72,500;0,6..72,600;1,6..72,400&family=Noto+Sans+TC:wght@400;500;700&family=Noto+Serif+TC:wght@400;500;600&display=swap" rel="stylesheet">
+<link href="https://api.fontshare.com/v2/css?f[]=switzer@400,500,600,700&display=swap" rel="stylesheet">
+<style>
+:root{--bg:#020202;--bg2:#101112;--panel:#161616;--card2:#1d1d1d;--line:#262626;--line2:#3a3a3a;--txt:#f5f5f4;--txt2:#d6d3d1;--mut:#8c8d91;
+--ice:#c0f0fb;--gold:#e3c06b;--ok:#4ade80;--bad:#f0716a;--info:#8fbcf5;--orange:#f0a061;--radius:14px;
+--serif:"Newsreader","Noto Serif TC",Georgia,serif;--sans:"Switzer","Noto Sans TC",-apple-system,system-ui,sans-serif}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--txt2);font-family:var(--sans);font-size:15px;line-height:1.65;-webkit-font-smoothing:antialiased}
+::selection{background:rgba(192,240,251,.28);color:#fff}
+a{color:var(--ice)}
+.wrap{max-width:1180px;margin:0 auto;padding:0 28px 70px}
+.hero{padding:44px 0 8px}
+.hero h1{font-family:var(--serif);font-size:clamp(36px,5.6vw,56px);font-weight:400;letter-spacing:-.015em;line-height:1.08;margin:0 0 10px;color:var(--txt)}
+.hero h1 span{font-style:italic;color:var(--ice)}
+.hero h1 em{font-style:normal;font-family:var(--sans);font-size:13px;letter-spacing:.08em;text-transform:uppercase;color:var(--mut);display:block;margin-top:10px}
+.lede{color:var(--txt2);font-size:15px;border-left:2px solid var(--ice);padding-left:18px;line-height:1.75;max-width:820px}
+.lede b{color:var(--txt)}
+.nav{position:sticky;top:0;z-index:50;background:rgba(2,2,2,.9);backdrop-filter:blur(10px);border-bottom:1px solid var(--line);margin:18px -28px 0;padding:10px 28px;display:flex;gap:4px;flex-wrap:wrap}
+.nav a{font-size:12.5px;color:var(--mut);padding:5px 11px;border-radius:999px;border:1px solid transparent;text-decoration:none}
+.nav a:hover{background:var(--panel);color:var(--ice);border-color:var(--line)}
+.nav a.back{margin-left:auto;color:var(--gold)}
+section{padding:34px 0 6px;border-top:1px solid var(--line);margin-top:10px}
+h2{font-family:var(--serif);font-size:clamp(23px,2.6vw,30px);font-weight:400;letter-spacing:-.01em;color:var(--txt);margin:0 0 14px;line-height:1.2}
+h3{font-family:var(--serif);font-size:20px;font-weight:500;color:var(--txt);margin:0 0 6px}
+h4{font-size:13px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);margin:16px 0 6px;font-weight:600}
+.sub{color:var(--mut);font-size:13px;margin:-6px 0 16px}
+.pill{display:inline-block;white-space:nowrap;font-size:12px;font-weight:500;padding:2px 10px;border-radius:999px;background:var(--panel);color:var(--txt2);border:1px solid var(--line2);margin-right:4px}
+.pill.gold{background:rgba(227,192,107,.10);color:var(--gold);border-color:rgba(227,192,107,.30)}
+.pill.blue{background:rgba(192,240,251,.10);color:var(--ice);border-color:rgba(192,240,251,.30)}
+.pill.ok{background:rgba(74,222,128,.1);color:var(--ok);border-color:rgba(74,222,128,.3)}
+.pill.bad{background:rgba(240,113,106,.1);color:var(--bad);border-color:rgba(240,113,106,.3)}
+.pill.mut{color:var(--mut)}
+/* summary cards */
+.kpis{display:grid;grid-template-columns:repeat(auto-fit,minmax(150px,1fr));gap:12px;margin:18px 0 6px}
+.kpi{background:var(--panel);border:1px solid var(--line);border-radius:var(--radius);padding:14px 16px}
+.kpi b{display:block;font-family:var(--serif);font-size:30px;font-weight:500;color:var(--txt);line-height:1.1}
+.kpi small{color:var(--mut);font-size:12px}
+/* timeline */
+.tlwrap{overflow-x:auto;border:1px solid var(--line);border-radius:var(--radius);background:var(--panel);padding:16px 16px 10px;margin:14px 0}
+.tl{position:relative;min-width:980px;height:160px}
+.tl .mon{position:absolute;top:0;font-size:11px;color:var(--mut);border-left:1px solid var(--line2);padding-left:5px;height:100%}
+.tl .mon.y{color:var(--gold)}
+.tl .bar{position:absolute;top:58px;height:18px;border-radius:5px;border:1px solid rgba(255,255,255,.18);cursor:pointer;transition:.15s}
+.tl .lab{position:absolute;font-size:11px;line-height:1.2;color:var(--txt);white-space:nowrap;cursor:pointer;padding-left:2px;border-left:2px solid var(--line2)}
+.tl .lab small{display:block;color:var(--mut);font-weight:500}
+.tl .lab.opt{opacity:.6}
+.tl .bar:hover{transform:translateY(-2px);box-shadow:0 8px 20px rgba(0,0,0,.5)}
+.tl .bar.opt{opacity:.45;border-style:dashed;background-image:repeating-linear-gradient(45deg,transparent 0 4px,rgba(0,0,0,.35) 4px 8px)}
+.tl .gap{position:absolute;top:84px;height:24px;border-top:1px dashed var(--line2);font-size:11px;color:var(--mut);text-align:center;line-height:24px}
+.tl .gap.warn{color:var(--bad);border-top-color:var(--bad)}
+.tl .home{position:absolute;top:118px;font-size:11px;color:var(--mut)}
+.legend{font-size:12px;color:var(--mut);display:flex;gap:16px;flex-wrap:wrap;margin:4px 0 0}
+.legend i{display:inline-block;width:12px;height:12px;border-radius:3px;vertical-align:-2px;margin-right:5px}
+/* table */
+table{width:100%;border-collapse:collapse;font-size:13.5px}
+th{text-align:left;font-size:11.5px;letter-spacing:.06em;text-transform:uppercase;color:var(--mut);font-weight:600;padding:8px 10px;border-bottom:1px solid var(--line2)}
+td{padding:9px 10px;border-bottom:1px solid var(--line);vertical-align:top}
+tr:hover td{background:rgba(255,255,255,.02)}
+.num{text-align:right;font-variant-numeric:tabular-nums;white-space:nowrap}
+.tiny{font-size:12px;color:var(--mut)}
+/* trip cards */
+.trip{background:var(--panel);border:1px solid var(--line);border-left:4px solid var(--c,var(--ice));border-radius:var(--radius);padding:20px 22px;margin:16px 0}
+.trip.opt{border-style:dashed;border-left-style:solid}
+.trip .hd{display:flex;gap:14px;align-items:flex-start;flex-wrap:wrap}
+.trip .hd h3{flex:1;min-width:240px;font-size:22px}
+.trip .hd .ck{display:flex;align-items:center;gap:8px;font-size:12.5px;color:var(--mut);cursor:pointer;user-select:none}
+.trip .hd .ck input{width:18px;height:18px;accent-color:var(--ice)}
+.trip .meta{display:flex;gap:18px;flex-wrap:wrap;font-size:13px;color:var(--mut);margin:4px 0 12px}
+.trip .meta b{color:var(--txt)}
+.grid2{display:grid;grid-template-columns:1.25fr 1fr;gap:22px}
+@media(max-width:860px){.grid2{grid-template-columns:1fr}}
+.days{margin:0;padding:0;list-style:none}
+.days li{display:grid;grid-template-columns:86px 1fr;gap:10px;padding:7px 0;border-bottom:1px dashed var(--line);font-size:13.5px}
+.days li:last-child{border-bottom:0}
+.days .d{color:var(--ice);font-variant-numeric:tabular-nums;font-size:12.5px;padding-top:2px}
+.days .d small{display:block;color:var(--mut)}
+.days .show{color:var(--txt);font-weight:600}
+.days .show::before{content:"🎸 ";font-weight:400}
+.days .fly::before{content:"✈ ";color:var(--mut)}
+.days .sight::before{content:"📍 ";color:var(--mut)}
+.box{background:var(--card2);border:1px solid var(--line);border-radius:10px;padding:12px 14px;margin:0 0 12px;font-size:13.5px}
+.box h4{margin:0 0 6px}
+.box ul{margin:0;padding-left:18px}
+.box li{margin:3px 0}
+.box .src{font-size:11.5px;color:var(--mut);margin-top:6px}
+.box .src a{color:var(--mut)}
+.tk{display:grid;grid-template-columns:1fr;gap:6px}
+.tk .r{display:grid;grid-template-columns:1fr auto;gap:10px;align-items:baseline;padding:6px 0;border-bottom:1px dashed var(--line)}
+.tk .r:last-child{border-bottom:0}
+.tk .r b{color:var(--txt);font-weight:600}
+.tk .r .w{font-size:12.5px;color:var(--mut)}
+.tk .r .p{text-align:right;white-space:nowrap;color:var(--gold);font-size:13px}
+.why{font-size:13.5px;color:var(--txt2);border-left:2px solid var(--gold);padding-left:12px;margin:10px 0 0}
+.cost{display:flex;justify-content:space-between;align-items:flex-end;gap:12px;flex-wrap:wrap;margin-top:14px;padding-top:12px;border-top:1px solid var(--line)}
+.cost small{display:block;color:var(--mut);font-size:12px}
+.cost .tot{font-family:var(--serif);font-size:28px;color:var(--txt);line-height:1.1}
+/* buy calendar */
+.cal{display:grid;grid-template-columns:repeat(auto-fill,minmax(300px,1fr));gap:12px}
+.cal .it{background:var(--panel);border:1px solid var(--line);border-radius:10px;padding:12px 14px;font-size:13.5px}
+.cal .it .when{font-size:12px;color:var(--gold);letter-spacing:.04em;text-transform:uppercase}
+.cal .it b{display:block;color:var(--txt);margin:2px 0}
+.cal .it.now{border-color:rgba(240,113,106,.5)}
+.cal .it.now .when{color:var(--bad)}
+.cal .it.done{opacity:.5}
+/* info list */
+.info{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:12px}
+.info .box{margin:0}
+.foot{color:var(--mut);font-size:12px;margin-top:40px;border-top:1px solid var(--line);padding-top:16px}
+.foot ol{padding-left:18px;margin:6px 0}
+.foot li{margin:2px 0;word-break:break-all}
+.toggle{display:flex;gap:8px;flex-wrap:wrap;margin:10px 0 0}
+.chip{border:1px solid var(--line2);background:var(--panel);color:var(--txt2);border-radius:999px;padding:5px 14px;cursor:pointer;font:inherit;font-size:13px;transition:.15s}
+.chip:hover{border-color:var(--ice);color:var(--ice)}.chip.on{background:var(--ice);color:#000;border-color:var(--ice)}
+@media(max-width:640px){.wrap{padding:0 16px 50px}.nav{margin:14px -16px 0;padding:8px 16px}.trip{padding:16px}.days li{grid-template-columns:72px 1fr}}
+</style>
+</head>
+<body>
+<div class="wrap">
+<div class="hero" id="top">
+<h1>Kurt's World Tour · <span>行程總規劃</span><em>2026.12 → 2027.11 · 以曼谷為基地 · 每 90 天內至少出國一次</em></h1>
+<p class="lede">這一頁把 <a href="index.html">主頁</a> 的場次資料排成<b>實際可執行的出國節奏</b>：什麼時候買票、怎麼串路線、住哪一區、順便玩哪裡，以及簽證／空域／節日這些會影響機票和心情的事。規則：<b>遠程（歐美）至少 12 天，近程（日本、東南亞）6–8 天</b>；核心 6 趟就能滿足「在泰國連續不超過 90 天」。資料查詢日 2026-11-04，票價為當日查到的官方面額或轉售起跳價，請以官網為準。</p>
+<div class="kpis" id="kpis"></div>
+</div>
+<nav class="nav"><a href="#s-tl">節奏總覽</a><a href="#s-trips">逐趟行程</a><a href="#s-buy">買票行事曆</a><a href="#s-visa">簽證・情勢・節日</a><a href="#s-stay">住宿原則</a><a href="#s-src">來源</a><a class="back" href="index.html">← 回主頁（場次／地圖／預算）</a></nav>
+
+<section id="s-tl">
+<h2>出國節奏總覽（90 天規則）</h2>
+<p class="sub">實線＝核心趟（建議一定排）；虛線＝加碼趟（想去再去）。下方灰字是「回泰國後到下次出發」的天數，超過 90 會變紅。勾選卡片右上角的「確定要去」會即時重算。</p>
+<div class="tlwrap"><div class="tl" id="tl"></div></div>
+<div class="legend"><span><i style="background:#e3c06b"></i>亞洲近程</span><span><i style="background:#c0f0fb"></i>澳洲</span><span><i style="background:#8fbcf5"></i>美國</span><span><i style="background:#f0a061"></i>歐洲</span><span><i style="background:#4ade80"></i>美＋歐 環球</span><span>⚑ 普吉島 12/28 Fatboy Slim 是國內線，不算出國，但很值得去（場地只有 600 人）</span></div>
+<div style="overflow-x:auto;margin-top:16px"><table id="sumtbl"></table></div>
+<p class="tiny" style="margin-top:8px">費用為估算（美元，機票依主頁慣例：5 小時以上航段算商務艙中位數；住宿為該城市中價位單人房；門票為官方面額或轉售起跳價），僅供排序比較。</p>
+</section>
+
+<section id="s-trips">
+<h2>逐趟行程</h2>
+<p class="sub">每趟都寫到「哪天在哪、看誰、票在哪買、住哪區、空檔去哪」。日期旁的 🎸 是演出日、✈ 是移動日、📍 是純觀光日。</p>
+<div class="toggle"><button class="chip on" data-f="all">全部</button><button class="chip" data-f="core">只看核心趟</button><button class="chip" data-f="opt">只看加碼趟</button></div>
+<div id="trips"></div>
+</section>
+
+<section id="s-buy">
+<h2>買票行事曆（依該做的時間排序）</h2>
+<p class="sub">紅框＝現在就該買（已開賣、名額有限或價格分階段上漲）。原則：官方售票 → 官方面額轉售（Twickets／Ticketmaster Fan-to-Fan／tixel／ticketjam）→ 最後才考慮 Viagogo／StubHub 這類二級市場，且 Oasis 明講非官方轉售票可能被取消。</p>
+<div class="cal" id="buycal"></div>
+</section>
+
+<section id="s-visa">
+<h2>簽證・國際情勢・節日（會影響機票與行程的事）</h2>
+<div class="info" id="visa"></div>
+</section>
+
+<section id="s-stay">
+<h2>住宿原則與各城市社群心得</h2>
+<p class="sub">原則：<b>看演唱會那幾晚住在「散場後 30 分鐘內能回到」的區域</b>，其餘夜晚再搬到觀光方便的區。大型場館散場叫車會塞 30–60 分鐘，優先選有軌道交通或走路可達的。以下整理自 2024–2026 年 Reddit／PTT／Dcard／旅遊部落格的分享，來源列在每格底部。</p>
+<div class="info" id="stay"></div>
+</section>
+
+<div class="foot" id="s-src"><b>參考來源（2026-11-04 查詢）</b><ol id="srcs"></ol>
+<p>本頁為個人規劃，不含任何商業用途。票價與政策隨時會變，出發前請再查官網。</p></div>
+</div>
+
+<script>
+// ===================== 資料 =====================
+const COLORS={asia:"#e3c06b",oc:"#c0f0fb",na:"#8fbcf5",eu:"#f0a061",rtw:"#4ade80"};
+const CONT={asia:"亞洲",oc:"大洋洲",na:"北美洲",eu:"歐洲",rtw:"美國＋歐洲"};
+// 每趟：id, n(名稱), kind(core/opt), cont, s/e(日期), bands, shows, cost{flight,hotel,nights,tickets,local}, days[], tickets[], why, stayKeys[]
+const TRIPS=[
+{id:"kl",n:"吉隆坡快閃 · Limp Bizkit",kind:"core",cont:"asia",s:"2026-12-08",e:"2026-12-10",bands:["Limp Bizkit"],shows:1,
+ cost:{flight:120,hotel:60,nights:2,tickets:140,local:30},
+ why:"2026 年 Limp Bizkit 唯一亞洲場，飛 2 小時。12 月出去一趟剛好把 90 天的時鐘歸零，下一趟可以排到 2 月底。",
+ days:[["12/08","二","fly","BKK → KUL（約 2h10m，AirAsia／Batik／馬航多班）。住 Bukit Bintang 或 KL Sentral。"],["12/09","三","show","Limp Bizkit @ National Hockey Stadium, Bukit Jalil（18+）。下午先逛 Pavilion／Lot 10 十號胡同吃東西，17:00 前搭 LRT 到 Bukit Jalil。"],["12/10","四","sight","Batu Caves（KTM 半小時）或 Petaling Street 午餐，晚班機回 BKK。"]],
+ tickets:[["Limp Bizkit KL 12/9","Ticket2U，RM398–786，已開賣，立刻買","https://www.ticket2u.com.my/event/50805/limp-bizkit-live-in-malaysia-one-stop-asia-show"]],
+ stay:["kl"]},
+{id:"phuket",n:"普吉島 · Fatboy Slim（國內線加碼）",kind:"opt",cont:"asia",s:"2026-12-27",e:"2026-12-29",bands:["Fatboy Slim"],shows:1,domestic:true,
+ cost:{flight:60,hotel:60,nights:2,tickets:45,local:30},
+ why:"不算出國，但 Café del Mar 的金字塔舞台只有約 600 人，是整份名單裡最近距離的一場。年底普吉島是旺季，房先訂。",
+ days:[["12/27","日","fly","BKK → HKT（1h25m），住 Kamala 海灘。"],["12/28","一","show","Fatboy Slim @ Café del Mar Phuket, Kamala（20+，Megatix ฿800 起）。"],["12/29","二","fly","回曼谷。"]],
+ tickets:[["Fatboy Slim Phuket 12/28","Megatix ฿800 起，容量約 600，已開賣","https://megatix.in.th/cafedelmarphuket"]],
+ stay:[]},
+{id:"jp",n:"日本冬季 · Weezer 巡迴（東京／京都／大阪＋名古屋）★",kind:"core",cont:"asia",s:"2027-02-11",e:"2027-02-19",bands:["Weezer"],shows:3,
+ cost:{flight:1800,hotel:110,nights:8,tickets:360,local:200},
+ why:"升級為核心趟：五場日本場是 Weezer 這輪離你最近、場地最小的一段（澳洲是 Arena，歐洲是 Arena）。建議看東京 2/12（週五，巡演首場）、京都 2/15（ROHM 全座位劇院，音響最好）、大阪 2/16（Zepp 1F 站票，離舞台最近）三場，路線一路往西不走回頭路；名古屋 2/18 最終場是加碼。若 5 月已排倫敦場，日本至少保留東京＋大阪。",
+ days:[["02/11","四","fly","BKK → HND（TG／ANA／JAL 直飛約 6h）。住有明或豐洲（Garden Theater 走路可到）。建國紀念日，人多。"],["02/12","五","show","★ Weezer @ Tokyo Garden Theater（18:00 開門／19:00 開演，S ¥18,000／A ¥16,000）。巡演日本首場。"],["02/13","六","sight","可加看第二場（17:00 開門／18:00 開演），或下北澤唱片行、澀谷 Tower Records、新宿黃金街。"],["02/14","日","fly","新幹線東京 → 京都（約 2h15m）。住東山／三条，ROHM Theatre 在岡崎（平安神宮旁）。"],["02/15","一","show","★ Weezer @ ROHM Theatre Kyoto Main Hall（18:00 開門／19:00 開演）。白天：南禪寺、哲學之道（2 月梅花）。"],["02/16","二","show","京都 → 大阪（JR 約 30 分）。★ Weezer @ Zepp Osaka Bayside（櫻島站，USJ 旁；1F 站票，另收飲料費）。"],["02/17","三","sight","休息日：奈良或大阪市區。不看名古屋的話今天 KIX → BKK 回家。"],["02/18","四","show","（加碼）新大阪 → 名古屋（新幹線約 50 分）。Weezer @ COMTEC PORTBASE（金城埠頭，日本最終場）。"],["02/19","五","fly","NGO（中部機場）→ BKK（TG 直飛約 6h）。"]],
+ tickets:[["Weezer 東京 2/12（或 2/13）","Creativeman 主辦，e+（イープラス）一般發售自 2026-09-05 起；S ¥18,000／A ¥16,000。2026-12 未查到售罄消息，但要你在 e+ 上確認剩餘座位。海外購票用 e+ Global 頁，或代購（Jasumo 等，另收手續費）","https://www.creativeman.co.jp/artist/2027/02weezer/"],["Weezer 京都 2/15／大阪 2/16","Kyodo Information（+81 570 200 888）；京都 S ¥18,000／A ¥16,000，大阪 1F 站票／2F 座位 ¥18,000 ＋飲料費","https://www.creativeman.co.jp/artist/2027/02weezer/"],["Weezer 名古屋 2/18（加碼）","Kyodo Tokai（+81 52 972 7466）；1F 站票／2F 座位 ¥18,000 ＋飲料費，學齡前兒童不可入場","https://www.creativeman.co.jp/artist/2027/02weezer/"]],
+ stay:["tokyo","kyotoosaka","nagoya"]},
+{id:"au",n:"澳洲 · 一張機票看 4 團 ★",kind:"core",cont:"oc",s:"2027-02-25",e:"2027-03-08",bands:["Marilyn Manson","Weezer","Underworld","Fatboy Slim"],shows:4,
+ cost:{flight:3400,hotel:140,nights:11,tickets:340,local:350},
+ why:"整份名單裡 CP 值最高的一趟：雪梨↔墨爾本各飛一次，四個團一場不漏，還有 Underworld 在 PICA 或 Golden Plains 的加碼選項。2–3 月是澳洲夏末，雪梨 Mardi Gras 遊行通常在 3 月第一個週六（2027 約 3/6），那週雪梨住宿會貴，先訂。",
+ days:[["02/25","四","fly","BKK → SYD（TG／Qantas 直飛約 9h，夜航）。"],["02/26","五","show","早上抵達雪梨。Marilyn Manson @ Enmore Theatre（Newtown）。住 Newtown／Surry Hills，散場走路或 King St 搭公車。"],["02/27","六","fly","SYD → MEL（1h30m）。下午 Fitzroy／Brunswick St 唱片行，晚上 Lygon St。"],["02/28","日","show","Weezer @ Rod Laver Arena（Melbourne Park，電車 70 號或走 15 分到 Flinders St）。"],["03/01","一","sight","大洋路一日（Twelve Apostles）或 Yarra Valley 酒莊。"],["03/02","二","fly","MEL → SYD。下午 Bondi → Coogee 海岸步道。"],["03/03","三","show","Underworld @ Hordern Pavilion（Moore Park，散場走 20 分到 Central 或搭輕軌 L2）。"],["03/04","四","sight","藍山一日（Katoomba，火車 2h）或曼利渡輪。"],["03/05","五","show","Fatboy Slim @ Carriageworks（Eveleigh，Redfern 站走 5 分）。3/6、3/7 還有兩場同場地，想連看再加。"],["03/06","六","sight","雪梨歌劇院內部導覽、The Rocks 週末市集；晚上 Mardi Gras 遊行（Oxford St，若在這天）。"],["03/07","日","sight","自由日：Palm Beach／獵人谷，或補看 Fatboy Slim 第三場。"],["03/08","一","fly","SYD → BKK。"]],
+ tickets:[["Marilyn Manson 雪梨 2/26（2/27 加場）","2026-10-29 宣布十多年來首次澳洲巡演，Ticketek／Destroy All Lines，11 月初開賣 → 看到就買，Enmore 只有 2,500 人","https://www.marilynmanson.com/"],["Weezer 墨爾本 2/28","Ticketek（Rod Laver Arena），已開賣，A$100–180 區間","https://weezer.com/"],["Underworld 雪梨 3/3","Ticketek／Moshtix，已開賣","https://underworldlive.com/"],["Fatboy Slim 雪梨 3/5–7","Carriageworks 售票（Moshtix），三場日期任選，已開賣","https://www.fatboyslim.net/live/"]],
+ stay:["sydney","melbourne"]},
+{id:"rtw",n:"環球大滿貫 · 美國音樂祭週 → 歐洲 ★★",kind:"core",cont:"rtw",s:"2027-05-11",e:"2027-06-10",bands:["Blink-182","The Offspring","Korn","The Prodigy","Marilyn Manson","Ugly Kid Joe","Weezer","Underworld","The Chemical Brothers"],shows:8,
+ cost:{flight:8200,hotel:150,nights:30,tickets:1150,local:900},
+ why:"這趟是整個 World Tour 的主菜：5/13–15 三天在美國看 Sonic Temple + Boardwalk Rock（Blink、Offspring、Korn、Prodigy、Manson，連 Ugly Kid Joe 都在 Sonic Temple 陣容裡），接著飛歐洲用 Weezer 倫敦、Primavera（Underworld + Chemical Brothers + Massive Attack）、Blink 柏林森林舞台收尾。一張環球票（BKK→美東→倫敦→柏林→BKK）比分兩趟各飛一次省一段長程。Metallica 6/2 Raleigh 和 Primavera 撞期，捨 Metallica（主頁另有 2 月 Sphere 路線可補）。",
+ days:[["05/11","二","fly","BKK → TPE → ORD／CMH（長榮／華航經台北，避開中東；約 20h 含轉機），抵達 Columbus。"],["05/12","三","sight","倒時差日：German Village、North Market、Short North 藝廊區。"],["05/13","四","show","Sonic Temple Day 1 @ Historic Crew Stadium：Blink-182 壓軸，同日 The Offspring、Turnstile、Mastodon、Jimmy Eat World。Ugly Kid Joe 也在四日陣容內（日期待官方分日表）。"],["05/14","五","show","清晨 CMH → BWI（1h20m），租車 2.5h 到 Ocean City（或從 DC 搭 BayRunner 巴士）。Boardwalk Rock Day 1：Korn 壓軸，同日 The Prodigy、Cypress Hill、Slash。"],["05/15","六","show","Boardwalk Rock Day 2：Marilyn Manson、Good Charlotte、Bad Omens 壓軸。"],["05/16","日","sight","Ocean City 海灘早晨 → 開回華盛頓 DC（3h）。還車。"],["05/17","一","sight","DC：國家廣場、Smithsonian 航太博物館、Georgetown。"],["05/18","二","fly","Amtrak Acela DC → NYC（3h）。住 Lower East Side／Williamsburg。"],["05/19","三","sight","NYC：Rough Trade／Generation Records、Brooklyn Bridge、Mercury Lounge 找場 gig。"],["05/20","四","fly","JFK → LHR 夜航（7h）。"],["05/21","五","sight","抵達倫敦。Camden 唱片行、Rough Trade East。"],["05/22","六","show","Weezer @ Alexandra Palace（Wood Green，散場走 15 分到 Alexandra Palace 站，Overground 回市區）。"],["05/23","日","sight","倫敦自由日：Tate Modern、Soho、或 Brixton Academy 看有誰。"],["05/24","一","fly","Eurostar 倫敦 → 巴黎（2h20m）。"],["05/25","二","show","Weezer @ Zénith Paris（La Villette，M5 Porte de Pantin）。三場 Weezer 擇一：倫敦場最值得（唯一英國場、7,300 人廳）；巴黎／阿姆斯特丹可改純觀光。"],["05/26","三","fly","Thalys／Eurostar 巴黎 → 阿姆斯特丹（3h20m）。晚上 Weezer @ AFAS Live（可選）。"],["05/27","四","sight","阿姆斯特丹：Rijksmuseum、Jordaan、Concerto 唱片行。"],["05/28","五","sight","自由日：烏特勒支或哈倫一日。"],["05/29","六","fly","AMS → BCN（2h）。住 Poblenou（Primavera 會場 Parc del Fòrum 旁）。"],["05/30","日","sight","巴塞隆納：聖家堂（先預約）、Gràcia 區。"],["05/31","一","sight","Costa Brava 一日（Tossa de Mar）或 Montserrat。"],["06/01","二","sight","Primavera 城市場 Primavera a la Ciutat（免費／低價暖身場，通常 6/1–6/2）。"],["06/02","三","sight","休息＋海灘；晚上會場週三開幕夜（部分年份有免費場）。"],["06/03","四","show","Primavera Sound Day 1（Parc del Fòrum，到凌晨 5 點，夜間公車 N6／N7 回市區）。"],["06/04","五","show","Primavera Sound Day 2。Underworld、The Chemical Brothers、Massive Attack、Turnstile、Fontaines D.C. 分日表 2027 春季公布。"],["06/05","六","show","Primavera Sound Day 3。"],["06/06","日","fly","睡飽。BCN → BER（2h50m）。住 Charlottenburg（Waldbühne 在西邊，S-Bahn 一段）。"],["06/07","一","sight","柏林：Hard Wax／Space Hall 唱片行、Tempelhof、Berghain 週一不開但可看外觀。"],["06/08","二","show","Blink-182 + Billy Talent + Pierce The Veil @ Waldbühne（22,000 人露天，S-Bahn Pichelsberg 站，散場走 15 分；帶雨衣）。"],["06/09","三","sight","博物館島／東邊畫廊，收拾。"],["06/10","四","fly","BER → FRA（ICE 4h）→ TG 直飛 BKK；或 BER 一轉（土航／芬航）回曼谷。"]],
+ tickets:[["Sonic Temple 5/13 單日票（Blink／Offspring）","官網已開賣（DWP，可 $1 頭款分期）；2026 年單日 GA 約 US$156–178、4 日 GA 約 $405 起，2027 應略高；轉售 4 日票已到 $600+，不要等","https://www.sonictemplefestival.com/"],["Boardwalk Rock 5/14–15（Korn／Prodigy／Manson）","Live Nation 2026-10-22 開賣，3 日 GA 與單日票；轉售單日 $355 起 → 官網還有就立刻買","https://www.boardwalkrock.com/"],["Weezer 倫敦 5/22","See Tickets／Ticketmaster UK，面額 £75 起，尚有票；轉售 £129 起","https://www.stereoboard.com/weezer-tickets/london/2027-05-22"],["Weezer 巴黎 5/25／阿姆斯特丹 5/26（可選）","Ticketmaster FR／NL，AFAS €78.54 起","https://www.afaslive.nl/en/agenda/weezer"],["Primavera Sound 6/3–5 全票","Fever／AccessTicket，2026-10-08 開賣，€295 + 手續費起，分階段漲價 → 現在買最便宜；單日票約 €135–155，通常 2027 春季才釋出","https://www.primaverasound.com/"],["Blink-182 柏林 6/8","Eventim，€102.60 起，2026-06-26 已開賣；轉售 £137 起","https://www.waldbuehne-berlin.de/"]],
+ stay:["columbus","oceancity","london","parisams","barcelona","berlin"]},
+{id:"ss",n:"日本夏日音樂祭 · Summer Sonic（陣容待公布）",kind:"core",cont:"asia",s:"2027-08-12",e:"2027-08-18",bands:["（2027 年初公布）"],shows:2,tbd:true,
+ cost:{flight:1800,hotel:120,nights:6,tickets:280,local:150},
+ why:"6 月回來後要在 9 月初前再出國一次，Summer Sonic（東京幕張 ＋ 大阪萬博公園，近年固定 8 月中旬週末）是最省力的選項：近、票好買、陣容每年都有一兩組名單上的團（2026 是 The Strokes、Suede）。若 2027 陣容沒興趣，備案是 Fuji Rock（7 月底，苗場）或改成回台灣。",
+ days:[["08/12","四","fly","BKK → NRT。住海濱幕張（會場走路）或東京站八重洲（京葉線 30 分）。"],["08/13","五","sight","幕張 outlet／東京市區；Summer Sonic 近年是週五–週日三天。"],["08/14","六","show","Summer Sonic Tokyo Day（ZOZO Marine Stadium + 幕張 Messe，10:00 開場）。1 日券約 ¥21,000。"],["08/15","日","show","Summer Sonic Tokyo Day 2（或改大阪場，新幹線 2h30m）。"],["08/16","一","sight","盂蘭盆節尾聲：東京住宿偏貴，可改住橫濱。"],["08/17","二","sight","自由日。"],["08/18","三","fly","回 BKK。"]],
+ tickets:[["Summer Sonic 2027 1 日券","官網 summersonic.com，陣容 1–3 月分批公布，3 日券每年都售罄；1 日券東京約 ¥21,000、大阪 ¥19,000。先註冊 Creativeman 會員拿先行抽選","https://www.summersonic.com/"]],
+ stay:["tokyo"]},
+{id:"uk",n:"英國 9 月 · Oasis Knebworth（官方面額轉售成功才成行）",kind:"opt",cont:"eu",s:"2027-09-16",e:"2027-09-28",bands:["Oasis"],shows:1,
+ cost:{flight:3500,hotel:130,nights:12,tickets:270,local:300},
+ why:"Oasis Live '27 全部 42 場三天內賣光，Knebworth 9/11–26 六場。唯一合理的路：Twickets 與 Ticketmaster 的官方面額轉售（£71–266），通常演出前幾週才陸續釋出，要盯。拿到票就排這趟，沒拿到就改走下面的台灣備案。倫敦 9 月天氣最好，這趟可以純英國：倫敦 → 曼徹斯特（Oasis 聖地巡禮）→ Knebworth。",
+ days:[["09/16","四","fly","BKK → LHR（TG 直飛 12h30m）。"],["09/17–09/20","","sight","倫敦 4 晚：Abbey Road、Camden、Brixton、Rough Trade、溫布利球場導覽。"],["09/21–09/23","","sight","火車到曼徹斯特（2h）：Northern Quarter、Salford Lads Club、Etihad／Old Trafford 導覽、Burnage。"],["09/24","五","fly","曼徹斯特 → 倫敦 → Stevenage（Knebworth 接駁起點，住 Stevenage／Hitchin／St Albans）。"],["09/25","六","show","Oasis @ Knebworth Park（若拿到 9/18、9/19 場就整趟往前平移一週）。"],["09/26","日","sight","補看第二場或劍橋一日。"],["09/27","一","sight","倫敦最後一天。"],["09/28","二","fly","LHR → BKK。"]],
+ tickets:[["Oasis Knebworth 9/18、19、25、26","只用 Twickets（UK）與 Ticketmaster UK 官方轉售，面額 £71–266；每個帳號上限 4 張；Viagogo 上 £313 起的票官方明說可能作廢","https://www.twickets.live/"]],
+ stay:["london"]},
+{id:"tw",n:"台灣 11 月 · 搖滾台中 ＋ 返鄉（收尾趟；若 9 月英國成行可改為 12 月短程）",kind:"core",cont:"asia",s:"2027-11-04",e:"2027-11-10",bands:["血肉果汁機 等（視陣容）"],shows:1,tbd:true,
+ cost:{flight:400,hotel:0,nights:6,tickets:0,local:100},
+ why:"搖滾台中每年 10 月底／11 月初在台中圓滿戶外劇場免費舉辦（2026 是 10/31），血肉果汁機幾乎年年在。8 月中回來後最晚 11 月 16 日前要再出國，這趟 11 月初回台灣剛好卡位，也把 2027 年收尾。",
+ days:[["11/04","四","fly","BKK → TPE（3h40m）。"],["11/05–11/07","","show","台中：搖滾台中（通常週六日），順便住台中。"],["11/08–11/09","","sight","台北／家人。"],["11/10","三","fly","TPE → BKK。"]],
+ tickets:[["搖滾台中 2027","免費，無需購票；日期約 9 月公布","https://www.facebook.com/rocktaichung/"]],
+ stay:[]}
+];
+// 2026-12 之後下一趟（提醒用）
+const AFTER_NOTE="若 9 月走英國而不走 11 月台灣，則 12/27 前需再出國一次（例如 12 月中吉隆坡／新加坡 3 天，或台灣跨年）。";
+
+// ===================== 住宿心得（填入社群資料） =====================
+const STAY={
+kl:{h:"🇲🇾 吉隆坡 · Bukit Jalil 國家曲棍球場",items:["住 Bukit Jalil（Pavilion Bukit Jalil 一帶）或 Sri Petaling LRT 沿線；部落客推 Sunway Velocity Hotel（Maluri，天橋接 LRT／MRT，到 Bukit Jalil 約 25 分、RM3.20）。4★ 約 RM250–450／晚。","散場：LRT Bukit Jalil（Sri Petaling 線）照常班表、不保證加班；叫車上車點在 Endah Parade（走 15 分）。本地人建議先走離場館到加油站／咖啡店再叫車，避開加成。","場館：分段放行、跟紫色箭頭走；Touch 'n Go 先儲值；避開 Jalan Merah Caga。","順遊：Pavilion Bukit Jalil、Bukit Jalil 公園；搭 LRT 回 Bukit Bintang／KLCC。"],src:["https://malaymail.com/news/showbiz/2026/10/27/plan-ahead-travel-smart-live-nation-malaysias-fan-journey-guide-to-the-weeknds-concert-at-tm-stadium-nasional/240791","https://www.lalamove.com/en-my/blog/tips-to-avoid-post-concert-crowd","https://www.sunwayhotels.com/sunway-velocity/experiences/blog/getting-to-bukit-jalil-stadium-a-concert-goer-s-guide"]},
+sydney:{h:"🇦🇺 雪梨 · Enmore Theatre／Hordern Pavilion／Carriageworks",items:["住 Newtown／Enmore 一區打三個場館：Enmore 走路、Carriageworks 經 Redfern 走 15 分、Hordern 從 Central 轉輕軌。The Urban Newtown（52–60 Enmore Rd）被稱「離 Enmore 最方便的飯店」，A$195–480／晚。備選 Central／Haymarket（輕軌 L2／L3 到 Moore Park，深夜唐人街有得吃）。","散場：Enmore → Newtown 站走 6 分，門口有 355／423／426／428／M30 公車。Hordern → Anzac Parade 輕軌站，大型活動有加班車與到 Central 的快捷接駁；走到 Central 20–25 分。Carriageworks → Redfern 站 5 分。","Enmore 規定：超過 30×30 cm 的包不能帶（寄物 A$3、只收卡、排隊前先寄）；18+ 要證件；只能帶空塑膠瓶。Reddit：住 Newtown「King St 吃的選擇多到爆」，CBD 反而普通。","順遊：King St 酒吧咖啡、Carriageworks 週六農夫市集、Centennial Park／SCG（Hordern 旁）。"],src:["https://www.enmoretheatre.com.au/visit/","https://transportnsw.info/travel-info/using-public-transport/getting-to-major-event-venues/getting-to-moore-park","https://www.timeout.com/sydney/hotels/the-urban-newtown"]},
+melbourne:{h:"🇦🇺 墨爾本 · Rod Laver Arena／PICA／The Underpass",items:["住 CBD 東側／Flinders St（穿過 Birrarung Marr 走 15–20 分到 RLA）或 Southbank。房價（A$）：青旅 40–70、平價 100–130、中價 130–190、高價 250+（ibis Melbourne Central ≈125、Rydges Chinatown ≈248、Langham ≈300）。","散場：RLA → Richmond／Jolimont 火車或 Swan St 電車；Reddit 叫車點：Alexandra Ave 近 Swan St 橋，或走到 Fed Square。PICA（Port Melbourne）很孤立：109 路電車要走 30 分、門口公車可能散場前就收班、叫車區會加成，到 CBD 走 50 分 → 跟人潮一起走。The Underpass 是高架橋下新場地（5,000+ 人，Novel 主辦），交通資訊尚未公布，看 novel.com.au。","PICA 心得：冷、廁所差、走過球場那段很暗，保全很多。","順遊：NGV／Fed Square、MCG 導覽、Queen Vic Market、St Kilda 海灘。"],src:["https://www.traveloka.com/en-au/explore/destination/best-areas-to-stay-near-rod-laver-arena-acc/483572","https://lr.us.psf.lt/r/melbourne/comments/1jt52h1/is_it_safe_to_go_to_a_concert_solo","https://beat.com.au/?p=497974"]},
+columbus:{h:"🇺🇸 Columbus · Sonic Temple（Historic Crew Stadium）",items:["露營 vs 飯店：場內 RV／豪華帳篷 US$841–1,008（350 位，秒殺），好處是整天可進出、有 after-party；2026 停車被罵「惡夢」。飯店選機場區（Homewood Suites 一帶）或 Easton／Polaris；音樂祭週末約 US$150–300。省錢派睡車上（Walmart 停車場、Planet Fitness $25 洗澡）。","進出：週日停車場出場「等很久」；早到才有近的停車位（南側停車場很遠）；社群沒提到官方接駁，叫車上下車區看官方地圖。","入場：10 點前排隊人潮重；透明包；帶可重複裝水的瓶子（中午水站排最久）；啤酒 $18、漢堡+薯條 $25；南門外有 Dirty Frank's 餐車；Aldi／Lowe's 走得到；r/SonicTempleFestival 找同好。","順遊：Short North／Arena District、Columbus Zoo、Franklin Park 溫室、OSU 校園。"],src:["https://reddit.sentinel-team.org/posts/1t7cjwm/snapshots/2026-05-08T20%3A12%3A11.791153Z","https://www.richlandsource.com/2026/05/17/sonic-temple-glampers-do-it-for-comfort-camaraderie-convenience/","https://reddit.sentinel-team.org/posts/1t8fcny/snapshots/2026-05-15T19%3A25%3A39.077743Z"]},
+oceancity:{h:"🇺🇸 Ocean City, MD · Boardwalk Rock（Inlet）",items:["r/OceanCity：「走得到最好，但要付溢價」——住 downtown／boardwalk 南段 15th St 以南（Carousel 公寓、Talbot Inn 需 4 晚）。官方飯店名單 US$240（Carousel）／$299（Princess Royale）到 $525–665（DoubleTree、Hilton Oceanfront）。省錢：中段＋租腳踏車，或 West OC（過 Rt 50 橋走路）。北端搭公車回來 15 分到 1.5 小時不等。","交通：BayRunner Shuttle BWI ↔ West OC Park & Ride 每天 7 班（BWI 08:40–20:40，約 3h15m），再轉 OC 公車（$4）；從 DC 開車 3 小時，沒有火車。散場 5.5 萬人同時離開——先去酒吧等人潮散；125th St 有 OC Bay Hopper 船。","場地：三個舞台（Thunder、Lightning 在沙灘；Bolt 在木棧道），中午到 22:00；downtown 停車場中午就滿；20:00 後封路；帶雨衣；有免費水站。","順遊：Boardwalk／Trimper's 遊樂園、Assateague 野馬島、West OC 海鮮。"],src:["https://reddit.sudovanilla.org/r/OceanCity/comments/1jtllme/places_to_stay","https://bayrunnershuttle.com/?p=101","https://www.oceancity.com/boardwalk-rock-fest","https://southernmarylandchronicle.com/2025/05/23/boardwalk-rock-2025-crowds-music-and-more/"]},
+london:{h:"🇬🇧 倫敦 · Alexandra Palace（＋9 月 Knebworth）",items:["住 Muswell Hill／Crouch End 的 B&B／Airbnb（走路或 W3 公車）；多人警告 Wood Green 夜晚別住；連鎖：Premier Inn New Southgate、Travelodge Wood Green／Manor House（£50–120）；Green Rooms 旅館走得到。","散場：Overground 到 Alexandra Palace 站（通往車站的階梯有時封閉 → 走馬路橋；Uber 會漫天喊價），或 W3／免費活動接駁到 Wood Green（Piccadilly 線）。","場內：街頭小吃攤（鴨肉捲）、車站對面酒吧暖身；大廳回音大、個子不高視線差；可容 1 萬人，想上欄杆要早到。","Knebworth：住 Stevenage／Hitchin／St Albans，演出日有接駁；9 月週末房源極少，拿到票當天就訂房。","順遊：Ally Pally 公園眺望、Highgate／Hampstead Heath、Camden。"],src:["https://www.mumsnet.com/talk/_chat/4969146-alexandra-palace","https://singletrackworld.com/forum/off-topic/ally-pally-getting-there"]},
+parisams:{h:"🇫🇷 巴黎 Zénith ／ 🇳🇱 阿姆斯特丹 AFAS Live",items:["巴黎：住 19 區 La Villette 旁或 Jaurès–Stalingrad 運河區，或 Bastille／Marais（M5 一線直達），€120–200。散場 M5 Porte de Pantin 650 m；地鐵收班後夜間巴士 Noctilien N13／N41／N45（Porte de Pantin）、N42／N140（Porte de la Villette）。順遊：科學城、愛樂廳、Canal de l'Ourcq。","阿姆斯特丹：住 ArenAPoort 飯店群（Holiday Inn Express ArenA Towers、Hampton、easyHotel，€100–200）或市中心。散場 Bijlmer ArenA 站走 2 分，地鐵 M50／M54 或 NS 火車 15 分到 Centraal；OVpay 直接刷銀行卡；計程車約 €40。"],src:["https://www.eutouring.com/zenith_paris_la_villette_transport.html","https://www.amsterdamtips.com/?p=5220","https://afaslive.nl/en/route-parking/public-transport"]},
+barcelona:{h:"🇪🇸 巴塞隆納 · Primavera Sound（Parc del Fòrum）",items:["住 Poblenou／Diagonal Mar（走路或電車），或 Gràcia／Eixample 沿 L4。r/primaverasound 常客住 El Raval 但警告深夜獨行不安全。音樂祭週 €120–250／晚。","深夜回程：L4 El Maresme|Fòrum 走 5 分——地鐵週日–四到 00:00、週五 02:00、週六 24 小時；T4 電車週四–日整夜；夜巴 N6／N7；€3 快捷接駁 Passeig de Taulat → Plaça Catalunya（週四約 00–05、週五 02–06、週六 03–06，AccessTicket 預訂）；計程車排很長；Bicing 24 小時。03:00 前可重入場。","規定：包 ≤24 L、50 cl 水瓶（無蓋）、禁單眼／保溫瓶；置物櫃要預訂、沒有寄物；扒手多——拉鍊上鎖、手機掛腕帶；帶保暖外層；場地端到端走 15 分以上；部分攤位只收現金。","順遊：觀光排在非音樂祭日（場地是水泥地會很累）：聖家堂、Barceloneta、哥德區。"],src:["https://reddit.birdcat.cafe/r/primaverasound/comments/1jq7nro/first_time_guide","https://www.catalannews.com/culture/item/primavera-sound-2025-practical-guide"]},
+berlin:{h:"🇩🇪 柏林 · Waldbühne",items:["住 Charlottenburg／Westend（S-Bahn Westkreuz–Pichelsberg 直達）或 Alexanderplatz（Park Inn；S9 直達 Olympiastadion 約 25 分），€90–180。","散場：S3／S9 Pichelsberg 走 10 分，或 U2 Olympiastadion；公車 M49／218。奧林匹克園區活動 S-Bahn 常塞到爆——安可時先走，或等 20–30 分；走去 U2 可以分流。","規定：包 ≤20×20×30 cm；主入口寄物 €5；可帶 0.5 L 無蓋 PET／紙盒飲料，禁食物、玻璃、雨傘；可帶毯子坐墊；視野最佳在舞台正對面 Glockenturm 側；停車場開演前 3.5 小時才開——搭大眾運輸。","順遊：Olympiastadion 導覽、Grunewald／Teufelsberg、夏洛滕堡宮。"],src:["https://loft.de/infos/waldbuehne","https://www.berlinstadtservice.de/xinh/Info_Waldbuehne.html","https://u2tour.de/travelguide/guides/en/Waldbhne.html"]},
+tokyo:{h:"🇯🇵 東京 · Tokyo Garden Theater（有明）／幕張",items:["有明：Villa Fontaine Grand Tokyo Ariake（官方飯店、與場館相鄰、有溫泉）；預算：相鐵 Grand Fresa 東京 Bay 有明（國際展示場站 3 分、步行 17 分）。¥15,000–30,000／晚。","交通：百合海鷗號有明站 4 分、臨海線國際展示場站 7 分，末班約 00:00 前後，否則計程車到新橋／銀座。","場館：Atrium Deck 有頂棚排隊不淋雨；館內投幣置物櫃（部分場次限用）；有明 Garden 持票可能折扣；4 層看台視野佳。","Summer Sonic：住海濱幕張（會場走路）或東京站八重洲（京葉線 30 分）；盂蘭盆節週房價高，3 個月前訂。","順遊：豐洲市場・千客萬來、teamLab Planets、台場。"],src:["https://www.gltjp.com/zh-hant/directory/item/13949/","https://article.his-j.com/kokunai/kanto/tokyo/post-19501/"]},
+kyotoosaka:{h:"🇯🇵 京都 ROHM Theatre ／ 大阪 Zepp Osaka Bayside",items:["京都：住東山／三条（地鐵東西線東山站走 10 分，平安神宮旁）；町家民宿 TabitabiStay 東山評論「看 ROHM 很方便」。¥12,000–25,000。散場東西線到烏丸御池／京都站，末班約 23:40；公車 5 系統。2 月約 2–10°C，偶有雪。","大阪：櫻島／Universal City：La'gent Hotel Osaka Bay 與 Zepp 相鄰（櫻島站 4 分）；或住梅田／難波（JR 櫻島線直達）。¥10,000–20,000。散場櫻島站走 4 分，JR 夢咲線往西九條轉環狀線，末班約 23:30–00:00；場館無停車場。","順遊：平安神宮、南禪寺、哲學之道、祇園；大阪 USJ、海遊館（渡輪 10 分）、梅田。"],src:["https://lagent.jp/osaka-bay/location","https://www.bushikaku.net/expedition/venue/access/5540170/","https://www.cocolocala.jp/hotels/18275","https://theaterguide.pages.dev/venues/rohm-theatre-kyoto/"]},
+nagoya:{h:"🇯🇵 名古屋 · COMTEC PORTBASE（金城埠頭）",items:["住名古屋站周邊（隔天搭名鐵往中部機場約 30 分）。¥10,000–18,000。","交通：名古屋站搭青波線（あおなみ線）到金城埠頭站約 24 分，下車步行即到；散場人多，回程車班較少，提早到月台。","順遊：名古屋城、大須商店街（二手唱片、古著）、味噌豬排。"],src:["https://www.creativeman.co.jp/artist/2027/02weezer/"]}
+};
+
+// ===================== 簽證／情勢／節日 =====================
+const VISA=[
+{h:"🇺🇸 美國 · ESTA",t:"台灣護照免簽 90 天，需 ESTA。費用自 2025-09-30 起由 US$21 漲到 US$40.27，2026-10-16 起 US$40.62；效期 2 年。至少出發前 72 小時申請，建議 2027 年 3 月就辦。轉機也要 ESTA。入境帶回程機票與訂房證明，手機可能被查。",s:[5,10]},
+{h:"🇬🇧 英國 · ETA",t:"台灣護照赴英需 ETA，2026-04-08 起 £20（原 £16），效期 2 年多次入境，用 UK ETA app 申請，通常 3 個工作天內核發。5 月倫敦場、9 月 Knebworth 共用一張。",s:[11]},
+{h:"🇪🇺 申根 · ETIAS 尚未上路、EES 已實施",t:"ETIAS（€20、效期 3 年）原訂 2026 Q4 啟用，2026 年 7 月歐盟已把日期從官網撤下，最快 2027 年；啟用後還有 6 個月寬限期。2027 年 5 月出發前再查 travel-europe.europa.eu。EES（出入境生物辨識）自 2025-10-12 起實施，第一次入境申根要按指紋＋拍照，多留 30–60 分鐘排隊。台灣護照需載有身分證字號才享免簽。申根 180 天內最多 90 天：5–6 月約 17 天，9 月（若去英國不算申根）無影響。",s:[1,2,3]},
+{h:"🇦🇺 澳洲 · ETA (601)",t:"台灣護照用 AustralianETA 手機 app 申請，A$20，通常數分鐘到 24 小時核發，效期 12 個月、每次停留 3 個月。護照需 NFC 掃描；出發前 1 週辦即可。",s:[12]},
+{h:"🇯🇵 日本／🇲🇾 馬來西亞／🇹🇼 台灣",t:"日本：免簽 90 天，用 Visit Japan Web 先填入境可省時間。馬來西亞：免簽 30 天，入境前 3 天內填 MDAC 數位入境卡。台灣：本國護照。",s:[]},
+{h:"✈ 中東空域危機（2026 年最重要的機票變數）",t:"2026-02-28 美以對伊朗開戰後波灣空域大面積關閉，4 月停火又在 6 月破局；EASA 最新警示要求歐洲航空公司至少到 2026-11-16 前避開波灣上空，Emirates／Qatar／Etihad 仍是縮減班表。曼谷–歐洲票價 3 月一度翻倍（經濟艙單程曾破 ฿70,000）。對策：(1) 歐洲線優先買 TG 直飛（倫敦、巴黎、法蘭克福、慕尼黑、米蘭、哥本哈根、奧斯陸等）或長榮經台北，不要買經杜拜／多哈的票；(2) 美國線走台北或東京轉，完全不受影響；(3) 澳洲線直飛不受影響；(4) 5–6 月歐洲旺季 + 空域緊縮 = 提早 4–5 個月訂（即 2027 年 1 月前訂 5 月的票）；(5) 保險選含「戰爭／空域關閉」取消的方案。",s:[13,14,15,16]},
+{h:"📅 節日與旺季（影響房價與人潮）",t:"2027-02-06 農曆新年（日本 2 月上旬是華人與札幌雪祭人潮，東京房價高）。2027-02-11 日本建國紀念日。雪梨 Mardi Gras 遊行約 3/6。日本黃金週 4/29–5/5（已避開）。美國 Memorial Day 5/31（紐約週末人多）。Primavera 週 Poblenou 房價是平日 2–3 倍，10 月就該訂。日本盂蘭盆 8/13–16 與 Summer Sonic 重疊，幕張／東京站附近 3 個月前訂。英國 9 月是最佳旅遊季，Knebworth 週末 Stevenage 房源極少。泰國潑水節 4/13–15、水燈節 2027-11-14：都在泰國。",s:[]},
+{h:"💱 匯率與付款",t:"所有估價以美元計；用主頁的幣別切換看泰銖／台幣。歐美票務平台多鎖信用卡國別，Ticketmaster UK／See Tickets 用台灣或泰國卡通常可過，Live Nation US 偶爾要美國帳單地址——先註冊好帳號、綁好卡再等開賣。",s:[]}
+];
+
+// ===================== 來源 =====================
+const SRCS=[
+"https://www.ticket2u.com.my/event/50805/limp-bizkit-live-in-malaysia-one-stop-asia-show",
+"https://schengentraveler.com/etias-taiwanese/",
+"https://navan.com/blog/when-does-etias-go-into-effect",
+"https://news.pts.org.tw/article/743997",
+"https://metropolisjapan.com/events/weezer-japan-tour-2027/",
+"https://niewmedia.com/en/news/2608weezer/",
+"https://www.creativeman.co.jp/artist/2027/02weezer/",
+"https://news.pollstar.com/2026/08/05/weezer-adds-international-dates-to-the-gathering/",
+"https://www.worldjournal.com/wj/amp/story/121617/8980289",
+"https://www.timeout.com/uk/news/oasis-2027-uk-resale-tickets-guide-092826",
+"https://www.canberratimes.com.au/story/9358294/whats-the-story-tickets-for-oasis-2027-tour-sell-out/",
+"https://www.thefader.com/2026/10/05/primavera-sound-barcelona-2027-lineup-ticket-details-doechii-caroline-polachek-phoebe-bridgers",
+"https://usestavisa.com/esta-for-taiwanese-citizens/",
+"https://visasnews.com/en/travel-to-the-uk-gets-more-expensive-as-eta-fee-rises/",
+"https://entrybrief.com/tw-passport/au/",
+"https://www.airhelp.com/en/flight-disruptions/gulf-airspace-warning-disrupts-dubai-doha-abu-dhabi-flights-30092026/",
+"https://www.khaosodenglish.com/tech/2026/03/04/europe-airfares-jump-100-bangkok-london-economy-ticket-tops-70000-baht/",
+"https://blog.wego.com/which-countries-have-reopened-airspace-after-the-us-iran-ceasefire/",
+"https://thethaiger.com/news/national/thailand-europe-airfares-surge-gulf-flight-suspensions",
+"https://blabbermouth.net/news/iron-maiden-blink-182-falling-in-reverse-and-korn-among-nearly-150-artists-confirmed-for-2027-sonic-temple-art-music-festival",
+"https://news.pollstar.com/2026/10/20/boardwalk-rock-2027-lineup-topped-by-iron-maiden-korn-bad-omens-may-14-16-in-ocean-city-md/",
+"https://www.stereoboard.com/weezer-tickets/london/2027-05-22",
+"https://www.afaslive.nl/en/agenda/weezer",
+"https://www.festivalinfo.nl/news/59443/Primavera-Sound-2027-kondigt-line-up-van-156-namen-aan-met-o-a-Turnstile-Fontaines-D-C-en-Doechii/",
+"https://www.stereoboard.com/blink-182-tickets/berlin/2027-06-08",
+"https://www.nme.com/?p=3952430",
+"https://niewmedia.com/en/news/2603summersonic02/",
+"https://www.tickpick.com/blog/metallica-2027-tour-tickets-presale-times/",
+"https://bravo-www.soapcentral.com/entertainment/how-much-tickets-sonic-temple-festival-2026-dates-location-lineup-know",
+"https://seatpick.com/blog/oasis-27-tour-how-to-make-sure-you-don-t-miss-out-on-any-sold-out-concert"
+];
+
+// ===================== 買票行事曆 =====================
+const BUY=[
+{w:"現在（2026-11）",n:"Limp Bizkit 吉隆坡 12/9",d:"Ticket2U RM398–786，開賣中。",now:true,trip:"kl"},
+{w:"現在（2026-11）",n:"Fatboy Slim 普吉島 12/28",d:"Megatix ฿800 起，容量 600。",now:true,trip:"phuket"},
+{w:"現在（2026-11）",n:"Marilyn Manson 雪梨 2/26",d:"10/29 才宣布，11 月初開賣，Enmore 2,500 人。",now:true,trip:"au"},
+{w:"現在（2026-11）",n:"Primavera Sound 全票",d:"€295+ 起，分階段漲價，越晚越貴。",now:true,trip:"rtw"},
+{w:"現在（2026-11）",n:"Sonic Temple 5/13 單日票",d:"已開賣，可 $1 頭款分期；轉售已翻倍。",now:true,trip:"rtw"},
+{w:"現在（2026-11）",n:"Boardwalk Rock 5/14–15",d:"10/22 開賣，單日或 3 日 GA。",now:true,trip:"rtw"},
+{w:"現在（2026-12）",n:"Weezer 東京 2/12、京都 2/15、大阪 2/16（＋名古屋 2/18）",d:"一般發售中（e+／Kyodo），S ¥18,000。離演出剩約 10 週，先確認座位再訂機票。",now:true,trip:"jp"},
+{w:"2026-11 ～ 12",n:"Weezer 墨爾本、Underworld 雪梨、Fatboy Slim 雪梨",d:"Ticketek／Moshtix，都在售票中，澳洲場少有秒殺。",trip:"au"},
+{w:"2026-12 前",n:"機票：BKK↔SYD（2/25–3/8）",d:"2 月底澳洲是夏末旺季尾，TG／Qantas 直飛提早 2–3 個月。",trip:"au"},
+{w:"2026-12 ～ 2027-01",n:"Weezer 倫敦 5/22（＋巴黎／阿姆斯特丹擇一）",d:"面額 £75 起尚有票，倫敦唯一場先買。",trip:"rtw"},
+{w:"2026-12 ～ 2027-01",n:"Blink-182 柏林 6/8",d:"Eventim €102.60 起，Waldbühne 22,000 人，不急但別拖過 2 月。",trip:"rtw"},
+{w:"2027-01 前",n:"機票：環球票 BKK→美東→倫敦→柏林→BKK（5/11–6/10）",d:"中東空域緊縮 + 歐洲旺季：越早越好。美段走台北／東京轉，歐段 TG 直飛或長榮。",trip:"rtw"},
+{w:"2027-01 前",n:"住宿：Columbus 5/12–13、Ocean City 5/13–15、Poblenou 6/2–6",d:"三個都是音樂祭週，房價會翻倍，先訂可免費取消的。",trip:"rtw"},
+{w:"2027-01 ～ 03",n:"Summer Sonic 2027 陣容公布 → 1 日券",d:"先註冊 Creativeman 先行抽選；3 日券通常公布陣容後一個月內售罄。",trip:"ss"},
+{w:"2027-03",n:"ESTA（美）、UK ETA（英）",d:"ESTA US$40.62 效期 2 年；ETA £20 效期 2 年。出發前至少 2 週辦妥。",trip:"rtw"},
+{w:"2027-04",n:"查 ETIAS 是否已啟用",d:"若啟用（€20），上線申請；有 6 個月寬限期但別賭。",trip:"rtw"},
+{w:"2027-05 ～ 09",n:"Oasis Knebworth 官方面額轉售",d:"開 Twickets ＋ Ticketmaster UK 通知，釋票多在演出前 2–6 週。面額 £71–266。",trip:"uk"},
+{w:"2027-06",n:"機票：BKK↔NRT（8/12–18）",d:"盂蘭盆節前後，日本線 2 個月前訂。",trip:"ss"},
+{w:"2027-09",n:"搖滾台中 2027 日期確認",d:"免費入場，確認週末後訂台中住宿＋台北機票。",trip:"tw"}
+];
+
+// ===================== 渲染 =====================
+const money=n=>"US$"+Math.round(n).toLocaleString();
+function total(t){const c=t.cost;return c.flight+c.hotel*c.nights+c.tickets+c.local}
+function dd(a,b){return Math.round((new Date(b)-new Date(a))/864e5)}
+function fmtD(s){return s.slice(0,4)+"/"+s.slice(5,7)+"/"+s.slice(8,10)}
+const state={on:new Set()};
+try{const saved=JSON.parse(localStorage.getItem("kwt_plan_on")||"null");if(Array.isArray(saved))saved.forEach(x=>state.on.add(x));}catch(e){}
+if(!state.on.size)TRIPS.filter(t=>t.kind==="core").forEach(t=>state.on.add(t.id));
+function save(){try{localStorage.setItem("kwt_plan_on",JSON.stringify([...state.on]))}catch(e){}}
+function active(){return TRIPS.filter(t=>state.on.has(t.id)&&!t.domestic).sort((a,b)=>a.s.localeCompare(b.s))}
+
+function renderTL(){
+ const el=document.getElementById("tl");el.innerHTML="";
+ const start=new Date("2026-11-01"),end=new Date("2027-12-31");const span=end-start;
+ const x=d=>((new Date(d)-start)/span*100);
+ for(let y=2026,m=10;!(y===2028);m++){if(m>11){m=0;y++;if(y===2028)break}
+  const d=new Date(y,m,1);const el2=document.createElement("div");el2.className="mon"+(m===0?" y":"");el2.style.left=x(d)+"%";el2.textContent=(m===0?y+"年 ":"")+(m+1)+"月";el.appendChild(el2)}
+ const all=TRIPS.slice().sort((a,b)=>a.s.localeCompare(b.s));
+ all.forEach((t,i)=>{const on=state.on.has(t.id);const go=()=>document.getElementById("t-"+t.id).scrollIntoView({behavior:"smooth",block:"start"});
+  const b=document.createElement("div");b.className="bar"+(on?"":" opt");b.style.left=x(t.s)+"%";b.style.width=Math.max(x(t.e)-x(t.s),0.9)+"%";b.style.background=COLORS[t.cont];b.title=t.n;b.onclick=go;el.appendChild(b);
+  const l=document.createElement("div");l.className="lab"+(on?"":" opt");l.style.left=x(t.s)+"%";l.style.top=(i%2?"16px":"34px");l.style.borderLeftColor=COLORS[t.cont];l.innerHTML=`${t.n.split(" · ")[0]}<small>${fmtD(t.s).slice(5)}–${fmtD(t.e).slice(5)} · ${dd(t.s,t.e)+1} 天</small>`;l.onclick=go;el.appendChild(l)});
+ const act=active();let prev="2026-11-04";let prevName="今天 11/4";
+ act.forEach(t=>{const g=dd(prev,t.s);const d=document.createElement("div");d.className="gap"+(g>90?" warn":"");d.style.left=x(prev)+"%";d.style.width=(x(t.s)-x(prev))+"%";d.textContent=(g>90?"⚠ ":"")+g+" 天";el.appendChild(d);prev=t.e});
+ const g=dd(prev,"2027-12-31");const d=document.createElement("div");d.className="gap"+(g>90?" warn":"");d.style.left=x(prev)+"%";d.style.width=(100-x(prev))+"%";d.textContent=(g>90?"⚠ 年底前需再出國一次 · ":"")+g+" 天到年底";el.appendChild(d);
+ const h=document.createElement("div");h.className="home";h.style.left="0";h.textContent="▲ 在泰國的天數（從 2026-11-04 起算）";el.appendChild(h);
+}
+function renderKpis(){const act=active();const allOn=TRIPS.filter(t=>state.on.has(t.id));const bands=new Set(allOn.flatMap(t=>t.bands.filter(b=>!b.startsWith("（"))));
+ let maxGap=0,prev="2026-11-04";act.forEach(t=>{maxGap=Math.max(maxGap,dd(prev,t.s));prev=t.e});maxGap=Math.max(maxGap,dd(prev,"2027-12-31"));
+ const days=allOn.reduce((n,t)=>n+dd(t.s,t.e)+1,0);const cost=allOn.reduce((n,t)=>n+total(t),0);
+ document.getElementById("kpis").innerHTML=`<div class="kpi"><b>${act.length}</b><small>趟出國（已勾選）</small></div><div class="kpi"><b>${bands.size}</b><small>個樂團</small></div><div class="kpi"><b>${allOn.reduce((n,t)=>n+t.shows,0)}</b><small>場演出</small></div><div class="kpi"><b>${days}</b><small>天在路上</small></div><div class="kpi"><b style="color:${maxGap>90?'var(--bad)':'var(--ok)'}">${maxGap}</b><small>最長連續在泰國天數（上限 90）</small></div><div class="kpi"><b>${money(cost)}</b><small>估算總花費</small></div>`}
+function renderTable(){const rows=TRIPS.slice().sort((a,b)=>a.s.localeCompare(b.s));let prev="2026-11-04";
+ let h=`<tr><th></th><th>趟</th><th>日期</th><th class="num">天數</th><th>樂團／場次</th><th class="num">距上次回泰國</th><th class="num">估算費用</th></tr>`;
+ rows.forEach(t=>{const on=state.on.has(t.id);const g=t.domestic?null:(on?dd(prev,t.s):null);if(on&&!t.domestic)prev=t.e;
+  h+=`<tr style="${on?"":"opacity:.5"}"><td><span class="pill ${t.kind==="core"?"blue":"mut"}">${t.domestic?"國內":t.kind==="core"?"核心":"加碼"}</span></td><td><a href="#t-${t.id}" style="color:var(--txt);text-decoration:none">${t.n}</a></td><td class="tiny">${fmtD(t.s)} → ${fmtD(t.e)}</td><td class="num">${dd(t.s,t.e)+1}</td><td class="tiny">${t.bands.join("、")} · ${t.shows} 場</td><td class="num" style="color:${g>90?'var(--bad)':'inherit'}">${g===null?"—":g+" 天"}</td><td class="num">${money(total(t))}</td></tr>`});
+ document.getElementById("sumtbl").innerHTML=h}
+let filter="all";
+function renderTrips(){const el=document.getElementById("trips");el.innerHTML="";
+ TRIPS.slice().sort((a,b)=>a.s.localeCompare(b.s)).filter(t=>filter==="all"||(filter==="core"?t.kind==="core":t.kind==="opt")).forEach(t=>{const c=COLORS[t.cont];const k=total(t);const on=state.on.has(t.id);
+  const days=t.days.map(d=>`<li><span class="d">${d[0]}<small>${d[1]?"週"+d[1]:""}</small></span><span class="${d[2]}">${d[3]}</span></li>`).join("");
+  const tk=t.tickets.map(x=>`<div class="r"><div><b>${x[0]}</b><div class="w">${x[1]}</div></div><div class="p"><a href="${x[2]}" target="_blank" rel="noopener">售票 ↗</a></div></div>`).join("");
+  const stays=t.stay.map(k2=>STAY[k2]?`<div class="box"><h4>${STAY[k2].h}</h4><ul>${STAY[k2].items.map(i=>`<li>${i}</li>`).join("")}</ul>${STAY[k2].src?`<div class="src">來源：${STAY[k2].src.map((s,i)=>`<a href="${s}" target="_blank" rel="noopener">[${i+1}]</a>`).join(" ")}</div>`:""}</div>`:"").join("");
+  el.insertAdjacentHTML("beforeend",`<div class="trip${t.kind==="opt"?" opt":""}" id="t-${t.id}" style="--c:${c}"><div class="hd"><h3>${t.n}</h3><label class="ck"><input type="checkbox" ${on?"checked":""} onchange="toggle('${t.id}')">${t.domestic?"列入花費":"確定要去（列入 90 天計算）"}</label></div>
+  <div class="meta"><span>📅 <b>${fmtD(t.s)} → ${fmtD(t.e)}</b>（${dd(t.s,t.e)+1} 天）</span><span>🌍 ${CONT[t.cont]}</span><span>🎸 ${t.bands.join("、")}</span><span>${t.kind==="core"?'<span class="pill blue">核心</span>':'<span class="pill mut">加碼</span>'}${t.tbd?'<span class="pill gold">陣容待公布</span>':""}</span></div>
+  <div class="why">${t.why}</div>
+  <div class="grid2" style="margin-top:14px"><div><h4>逐日行程</h4><ul class="days">${days}</ul></div><div><h4>買票</h4><div class="box"><div class="tk">${tk}</div></div><h4>住宿與順遊（社群心得）</h4>${stays||'<div class="box tiny">見「住宿原則」段落。</div>'}</div></div>
+  <div class="cost"><div><small>機票 ${money(t.cost.flight)}${t.cost.flight>500?" 商務艙":" 經濟艙"} · 當地交通 ${money(t.cost.local)}</small><small>門票 ${money(t.cost.tickets)} · 住宿 ${money(t.cost.hotel*t.cost.nights)}（${t.cost.nights} 晚 × ${money(t.cost.hotel)}）</small></div><div style="text-align:right"><div class="tot">${money(k)}</div><small>每場均攤 ${money(k/t.shows)} · ${t.bands.length} 團 ${t.shows} 場</small></div></div></div>`)});
+}
+function renderBuy(){document.getElementById("buycal").innerHTML=BUY.map(b=>`<div class="it${b.now?" now":""}${state.on.has(b.trip)?"":" done"}"><div class="when">${b.w}</div><b>${b.n}</b><div class="tiny">${b.d}</div></div>`).join("")}
+function renderVisa(){document.getElementById("visa").innerHTML=VISA.map(v=>`<div class="box"><h4>${v.h}</h4><div>${v.t}</div>${v.s.length?`<div class="src">來源：${v.s.map(i=>`<a href="${SRCS[i]}" target="_blank" rel="noopener">[${i+1}]</a>`).join(" ")}</div>`:""}</div>`).join("")}
+function renderStay(){const el=document.getElementById("stay");el.innerHTML=Object.values(STAY).map(s=>`<div class="box"><h4>${s.h}</h4><ul>${s.items.map(i=>`<li>${i}</li>`).join("")}</ul>${s.src?`<div class="src">來源：${s.src.map((u,i)=>`<a href="${u}" target="_blank" rel="noopener">[${i+1}]</a>`).join(" ")}</div>`:""}</div>`).join("")}
+function renderSrcs(){document.getElementById("srcs").innerHTML=SRCS.map(u=>`<li><a href="${u}" target="_blank" rel="noopener" style="color:var(--mut)">${u}</a></li>`).join("")}
+function toggle(id){state.on.has(id)?state.on.delete(id):state.on.add(id);save();renderAll()}
+function renderAll(){renderKpis();renderTL();renderTable();renderTrips();renderBuy()}
+document.querySelectorAll(".toggle .chip").forEach(b=>b.onclick=()=>{document.querySelectorAll(".toggle .chip").forEach(x=>x.classList.remove("on"));b.classList.add("on");filter=b.dataset.f;renderTrips()});
+renderVisa();renderStay();renderSrcs();renderAll();
+</script>
+</body>
+</html>
